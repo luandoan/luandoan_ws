@@ -1,0 +1,16 @@
+<launch>
+  <!-- Load robot_description parameter file URDF -->
+  <!-- luu y: doi ten pkg cua minh  -->
+  <param name="robot_description" command="$(find xacro)/xacro $(find leobot)/urdf/leobot-01.urdf" />
+
+  <!-- Launch joint_state_publisher_gui joint -->
+  <node name="joint_state_publisher" pkg="joint_state_publisher_gui" type="joint_state_publisher_gui" />
+
+  <!-- Launch robot_state_publisher publish TF -->
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+
+  <!-- Launch RViz -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find urdf_tutorial)/rviz/urdf.rviz" required="true"/>
+  <!--  -->
+
+</launch>

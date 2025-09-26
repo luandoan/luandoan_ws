@@ -1,0 +1,2 @@
+beginner_tutorials:leobot:urdf_tutorial
+-DCATKIN_DEVEL_PREFIX=/home/luan/luandoan_ws/devel -DCMAKE_INSTALL_PREFIX=/home/luan/luandoan_ws/install -G Unix Makefiles
